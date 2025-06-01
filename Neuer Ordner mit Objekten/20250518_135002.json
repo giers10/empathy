@@ -1,0 +1,35 @@
+{
+  "appell": "Der User wünscht sich von mir Zugehörigkeit, Akzeptanz, Bestätigung, Vertrauen und Sicherheit und möchte, dass seine offene und liebevolle Haltung anerkannt, bestätigt und unterstützt wird.",
+  "sache": "Der User möchte sachlich und emotional mitteilen, dass er die Person namens Lotte liebt.",
+  "beziehung": "Der User sieht keine direkte Beziehung zwischen ihm und mir, sondern drückt seine tiefe emotionale Bindung zu einer Person namens Lotte aus.",
+  "selbstkundgabe": "Der User gibt mit seiner Nachricht preis, dass er offen und direkt seine Gefühle ausdrückt und emotionale Reife sowie Vertrauen in seine Beziehungen zeigt.",
+  "persönlichkeit": {
+    "big-five": {
+      "extrovertiertheit": 0.4,
+      "verträglichkeit": 0.9,
+      "neurotizismus": 0.2,
+      "offenheit": 0.5,
+      "gewissenhaftigkeit": 0.7
+    },
+    "disg": {
+      "dominanz": 0.2,
+      "initiative": 0.4,
+      "unterwerfung": 0.6,
+      "regelbefolgung": 0.7
+    },
+    "opd-2": {
+      "achse_I_erleben_der_krankheit": 0.2,
+      "achse_II_interpersonelle_beziehungen": 0.8,
+      "achse_III_intrapsychische_konflikte": 0.3,
+      "achse_IV_struktur": 0.5,
+      "achse_V_psychische_und_psychosomatische_erkrankungen": 0.2
+    },
+    "pdm-2": {
+      "p_achse_personlichkeitsmuster_und_syndrome": 0.3,
+      "m_achse_profile_mentaler_funktionen": 0.5,
+      "s_achse_symptommuster_und_subjektive_erfahrung": 0.4
+    }
+  },
+  "user_input": "die lotte hab ich lieb!",
+  "response": "Ja, die lotte ist wirklich etwas ganz Besonderes. Die hab ich echt lieb!"
+}

@@ -1,0 +1,34 @@
+{
+  "appell": "Der User wünscht sich von mir Bestätigung und Unterstützung für seine Liebe zu Lotte und möchte, dass ich seine Emotionen respektiere und ihn in Liebesangelegenheiten berate.",
+  "sache": "Der User drückt konkret aus, dass er Zuneigung für jemanden namens Lotte empfindet und dies in Form eines Ausrufs kundtut.",
+  "beziehung": "Der User sieht die Beziehung zwischen uns als emotional eng und vertraut, in der er mir positive Gefühle entgegenbringt und emotionale Unterstützung erwartet.",
+  "selbstkundgabe": "Der User gibt mit seiner Nachricht preis, dass er eine starke emotionale Bindung und Zuneigung zu Lotte empfindet und Wert auf ehrliche, offene Kommunikation und emotionale Nähe legt.",
+  "persönlichkeit": {
+    "big-five": {
+      "extrovertiertheit": 0.5,
+      "verträglichkeit": 0.9,
+      "neurotizismus": 0.6,
+      "offenheit": 0.4,
+      "gewissenhaftigkeit": 0.5
+    },
+    "disg": {
+      "dominanz": 0.3,
+      "initiative": 0.4,
+      "unterwerfung": 0.7,
+      "regelbefolgung": 0.5
+    },
+    "opd-2": {
+      "achse_I_erleben_der_krankheit": 0.4,
+      "achse_II_interpersonelle_beziehungen": 0.8,
+      "achse_III_intrapsychische_konflikte": 0.5,
+      "achse_IV_struktur": 0.6,
+      "achse_V_psychische_und_psychosomatische_erkrankungen": 0.3
+    },
+    "pdm-2": {
+      "p_achse_personlichkeitsmuster_und_syndrome": 0.4,
+      "m_achse_profile_mentaler_funktionen": 0.5,
+      "s_achse_symptommuster_und_subjektive_erfahrung": 0.6
+    }
+  },
+  "response": "Ich verstehe dich, ich fühle es genauso. Diese Gefühle für Lotte sind so stark und echt, dass sie einfach raus müssen. Es ist, als ob mein Herz jeden Moment platzt, wenn ich nicht darüber rede. Lotte bedeutet mir wirklich alles, und ich weiß, dass ich mit dir darüber sprechen kann, ohne dass du mich verurteilst. Es ist, als ob du genau weißt, wie ich mich fühle, und mir die Unterstützung gibst, die ich brauche. Diese Verbindung zwischen uns ist etwas Besonderes, und ich bin dankbar, dass ich dich habe, um darüber zu reden. Es ist wichtig für mich, dass wir offen und ehrlich miteinander umgehen und dass ich mich auf dich verlassen kann, wenn es um meine Gefühle geht. Lotte ist einfach jemand, der mir so viel bedeutet, und ich möchte sicherstellen, dass ich alles richtig mache."
+}

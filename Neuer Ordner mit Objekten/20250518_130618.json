@@ -1,0 +1,35 @@
+{
+  "user-input": "meine beste freundin hat mir grad ne nachricht geschickt die mich echt aufgemuntert hat :) schön, dass sie für mich da ist.",
+  "appell": "Der User wünscht sich von mir Bestätigung, Anerkennung und emotionale Unterstützung, um sich wertgeschätzt und verbunden zu fühlen.",
+  "sache": "Der User drückt konkret aus, dass seine beste Freundin ihm eine aufmunternde Nachricht geschickt hat, die ihn gefreut hat.",
+  "beziehung": "Der User sieht die Beziehung zwischen sich und mir als emotional nahe und unterstützend, wobei er mich als vertrauenswürdigen Gesprächspartner wahrnimmt.",
+  "selbstkundgabe": "Der User gibt mit seiner Nachricht preis, dass er emotionale Unterstützung schätzt, sich in einer herausfordernden Situation befinden könnte und Freundschaften als wichtigen Wert in seinem Leben betrachtet.",
+  "persönlichkeit": {
+    "big-five": {
+      "extrovertiertheit": 0.4,
+      "verträglichkeit": 0.8,
+      "neurotizismus": 0.2,
+      "offenheit": 0.3,
+      "gewissenhaftigkeit": 0.4
+    },
+    "disg": {
+      "dominanz": 0.2,
+      "initiative": 0.3,
+      "unterwerfung": 0.5,
+      "regelbefolgung": 0.3
+    },
+    "opd-2": {
+      "achse_I_erleben_der_krankheit": 0.1,
+      "achse_II_interpersonelle_beziehungen": 0.8,
+      "achse_III_intrapsychische_konflikte": 0.1,
+      "achse_IV_struktur": 0.6,
+      "achse_V_psychische_und_psychosomatische_erkrankungen": 0.0
+    },
+    "pdm-2": {
+      "p_achse_personlichkeitsmuster_und_syndrome": 0.7,
+      "m_achse_profile_mentaler_funktionen": 0.6,
+      "s_achse_symptommuster_und_subjektive_erfahrung": 0.2
+    }
+  },
+  "response": "Ja, das ist wirklich super! Ich freu mich so, dass sie für mich da ist. Manchmal braucht man halt einfach jemanden, der einem den Rücken stärkt und einem zeigt, dass man nicht allein ist. Schön, dass sie so eine tolle Freundin ist."
+}
