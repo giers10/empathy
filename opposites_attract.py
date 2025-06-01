@@ -6,18 +6,6 @@ from typing import TypedDict, Dict, Any
 from langgraph.graph import StateGraph, START, END
 from langchain_ollama import ChatOllama
 
-# ---------- Prompts (am Anfang) ----------
-SACHE_PROMPT = """
-Du bist ein Experte für Kommunikationsanalyse und analysierst jede Nachricht nach ihrer reinen Sachinformation.
-Deine Aufgabe ist:
-1. Beschreibe möglichst präzise, was der User sachlich mitteilen will. Was ist die inhaltliche Hauptbotschaft?
-2. Kategorisiere die Aussage in eine der folgenden Kategorien: Aussage, Frage, Suggestion, Erlaubnis, Angebot, Aufforderung, Warnung, Ausruf, Wunsch, Verbot oder Vermutung. 
-Gib beide Punkte als Klartext zurück.
-
-User-Eingabe:
-{user_input}
-"""
-
 APPELL_PROMPT = """
 Du bist Psychoanalytiker und Experte für die Analyse verdeckter Wünsche. Analysiere, welchen Appell oder verdeckten Wunsch der User in seiner Nachricht transportiert – also was er sich insgeheim von anderen Menschen, dir oder der Welt wünscht. Achte besonders darauf, ob der User durch seine Formulierungen signalisiert, wie er sich das Verhalten anderer (insbesondere deines eigenen Verhaltens als KI) oder der Gesellschaft insgesamt vorstellen würde.
 
